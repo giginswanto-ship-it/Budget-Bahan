@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="csrf-token" content="{{ csrf_token() }}" />
   <title>Print Budget Info — Kontrol Budget Pembelian Bahan Print</title>
+  <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}" />
+  <link rel="manifest" href="{{ asset('manifest.json') }}" />
   <link rel="stylesheet" href="{{ asset('css/styles.css') }}" />
 </head>
 <body>

@@ -3,8 +3,12 @@
 Aplikasi kontrol budget pembelian bahan print berbasis **Laravel 12** dan **Database SQL** (siap langsung jalan dengan **SQLite** maupun **MySQL / MariaDB**), mempertahankan 100% tampilan dan desain dashboard yang sama.
 
 ## Cara Menjalankan (Langsung Siap Pakai)
-1. **Cara paling mudah**: Double-click file **`JALANKAN_SERVER.bat`** di folder ini — server Laravel otomatis berjalan dan browser terbuka ke `http://127.0.0.1:8000`.
-2. **Atau lewat terminal (PowerShell / CMD)**:
+1. **Mode Aplikasi Desktop Windows (`.exe`) — Disarankan**:
+   - Double-click file **`PrintBudgetApp.exe`** di folder ini.
+   - Server Laravel + SQL berjalan otomatis di latar belakang tanpa jendela hitam CMD, dan aplikasi langsung terbuka di **jendela aplikasi desktop mandiri** (tanpa address bar browser). Saat jendela ditutup, server otomatis berhenti dengan rapi.
+   - Ingin ikon aplikasi di Desktop Windows? Jalankan sekali **`desktop\Buat_Shortcut_Desktop.bat`**.
+2. **Mode Browser Biasa**: Double-click **`JALANKAN_SERVER.bat`** (membuka `http://127.0.0.1:8000` di browser).
+3. **Atau lewat terminal (PowerShell / CMD)**:
    ```bash
    php artisan migrate --seed
    php artisan serve

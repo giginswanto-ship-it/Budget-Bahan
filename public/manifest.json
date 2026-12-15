@@ -1,0 +1,16 @@
+{
+  "name": "Print Material Budget Info",
+  "short_name": "Print Budget",
+  "description": "Aplikasi Kontrol Budget Pembelian Bahan Print (Laravel + SQL)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#dde3ea",
+  "theme_color": "#0b63b8",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
